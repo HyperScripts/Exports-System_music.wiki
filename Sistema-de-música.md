@@ -1,0 +1,12 @@
+# 📂 Todas as exports do sistema de música
+
+```lua
+exports['[HS]System_music']:givePlayerPremium( elemento ) -- elemento player
+exports['[HS]System_music']:giveAccountPremium( account ) -- account do player
+exports['[HS]System_music']:getPlayerPremium( elemento ) -- elemento do player
+exports['[HS]System_music']:getAccPremium( elemento ) -- account do player
+exports['[HS]System_music']:takePlayerPremium( elemento ) -- elemento player
+exports['[HS]System_music']:takeAccountPremium( elemento ) -- account do player
+exports['[HS]System_music']:create_jbl( elemento ) -- elemento player
+exports['[HS]System_music']:destroy_jbl( elemento ) -- elemento player
+```
