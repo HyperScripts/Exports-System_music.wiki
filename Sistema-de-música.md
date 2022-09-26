@@ -29,7 +29,7 @@ end)
 ### ⚒ Comando de setar vip no account do player
 
 ```lua
-addCommandHandler('givepremium', function( player )
+addCommandHandler('giveaccpremium', function( player )
     if not getAccPremium( getAccounName(getPlayerAccount(player)) ) then
         giveAccountPremium( getAccounName(getPlayerAccount(player)) )
         iprint('premium setado com sucesso.')
@@ -55,7 +55,7 @@ end)
 ### ⚒ Comando de remover premium do account do player
 
 ```lua
-addCommandHandler('takepremium', function( player )
+addCommandHandler('takeaccpremium', function( player )
     if getAccPremium( getAccounName(getPlayerAccount(player)) ) then
         takeAccountPremium( getAccounName(getPlayerAccount(player)) )
         iprint('premium removido com sucesso.')
