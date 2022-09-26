@@ -64,3 +64,21 @@ addCommandHandler('takeaccpremium', function( player )
     end
 end)
 ```
+
+### ⚒ Comando para criar a jbl no player
+
+```lua
+addCommandHandler('createjbl', function( player )
+    exports['[HS]System_music']:create_jbl( player )
+    iprint('jbl criada com sucesso')
+end)
+```
+
+### ⚒ Comando para destruir a jbl do player
+
+```lua
+addCommandHandler('destroyjbl', function( player )
+    exports['[HS]System_music']:destroy_jbl( player )
+    iprint('jbl destruida com sucesso')
+end)
+```
