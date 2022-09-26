@@ -25,3 +25,16 @@ addCommandHandler('givepremium', function( player )
     end
 end)
 ```
+
+### ⚒ Comando de setar vip no account do player
+
+```lua
+addCommandHandler('givepremium', function( player )
+    if not getPlayerPremium( player ) then
+        giveAccountPremium( getAccounName(getPlayerAccount(player)) )
+        iprint('premium setado com sucesso.')
+    else
+        iprint('Você já possui premium.')
+    end
+end)
+```
