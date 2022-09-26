@@ -30,11 +30,24 @@ end)
 
 ```lua
 addCommandHandler('givepremium', function( player )
-    if not getPlayerPremium( player ) then
+    if not getAccPremium( getAccounName(getPlayerAccount(player)) ) then
         giveAccountPremium( getAccounName(getPlayerAccount(player)) )
         iprint('premium setado com sucesso.')
     else
         iprint('Você já possui premium.')
+    end
+end)
+```
+
+### ⚒ Comando de remover premium do player
+
+```lua
+addCommandHandler('takepremium', function( player )
+    if getPlayerPremium( player ) then
+        takePlayerPremium( player )
+        iprint('premium removido com sucesso.')
+    else
+        iprint('Você não possui premium.')
     end
 end)
 ```
