@@ -51,3 +51,16 @@ addCommandHandler('takepremium', function( player )
     end
 end)
 ```
+
+### ⚒ Comando de remover premium do account do player
+
+```lua
+addCommandHandler('takepremium', function( player )
+    if getAccPremium( getAccounName(getPlayerAccount(player)) ) then
+        takeAccountPremium( getAccounName(getPlayerAccount(player)) )
+        iprint('premium removido com sucesso.')
+    else
+        iprint('Você não possui premium.')
+    end
+end)
+```
