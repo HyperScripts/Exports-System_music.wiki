@@ -10,3 +10,18 @@ exports['[HS]System_music']:takeAccountPremium( elemento ) -- account do player
 exports['[HS]System_music']:create_jbl( elemento ) -- elemento player
 exports['[HS]System_music']:destroy_jbl( elemento ) -- elemento player
 ```
+
+# ❓Exemplos via comando de como utilizar:
+
+### ⚒ Comando de setar premium no player
+
+```lua
+addCommandHandler('givepremium', function( player )
+    if not exports['[HS]System_music']:getPlayerPremium( player ) then
+        exports['[HS]System_music']:givePlayerPremium( player )
+        iprint('premium setado com sucesso.')
+    else
+        iprint('Você já possui premium.')
+    end
+end)
+```
